@@ -11,6 +11,8 @@ En el caso del análisis de datos dentro de un entorno científico (arrays, alin
 
 La solución propuesta es realizar una plataforma web que permita, a través de librerías implementadas de la comunidad, poder comparar tu script realizado en un determinado lenguaje de programación, con otros lenguajes de programación para poder observar las diferencias en los datos que se obtienen y así poder llevar a cabo un análisis más completo.
 
+![Project Diagram](https://https://github.com/Aruma27/Bioenterprise-Perkin-Elmer/blob/master/Project/Diagrama.png)
+
 **How the solution is going to fulfill the requirements**
 
 A través de la aplicación se podrán llevar a cabo comparaciones entre los diferentes lenguajes de programación. Esto dará 
