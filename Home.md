@@ -12,7 +12,7 @@ In the scenario of data analysis within a scientific environment (arrays, sequen
 
 The proposed solution shown in this page is to create a web platform that allows, through implemented libraries of the community, to compare your script made in a particular programming language, with other programming languages to be able to observe the differences in the data that are obtained and thus to carry out a more complete analysis. Here we can see a diagram about how does the application works.
 
-![PROJECT DIAGRAM](https://github.com/Aruma27/Bioenterprise-Perkin-Elmer/blob/master/Tutorials/Diagrama.jpg)
+![PROJECT DIAGRAM](https://github.com/Aruma27/Bioenterprise-Perkin-Elmer/blob/master/Tutorials/Diagrama2.jpg)
 
 **How the solution is going to fulfill the requirements**
 
